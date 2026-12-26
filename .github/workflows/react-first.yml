@@ -1,6 +1,10 @@
 name: React first
 on: 
   push: 
+  pull_request: 
+    # branches: 
+    #   - main
+
 
 jobs:
   React-first-job:
