@@ -34,3 +34,4 @@ jobs:
           name: react-build
           path: dist/
           retention-days: 7
+          
